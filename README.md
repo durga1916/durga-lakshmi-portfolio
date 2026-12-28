@@ -18,7 +18,7 @@ Explore my portfolio to learn more about my work and projects.
 ## Connect
 - [GitHub](https://github.com/durga1916)
 - [LinkedIn](https://www.linkedin.com/in/durgalakshmi443)
-
+- [portfolio] ( https://durga1916.github.io/durga-lakshmi-portfolio/ )
 ---
 
 *Thanks for visiting!*
